@@ -3,7 +3,7 @@
 
 package:
   name: r-quantreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f42292c5ab25a15f39295b93391deafef192fe09eefde563399a64eba7e0169a
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
